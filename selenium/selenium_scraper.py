@@ -3,15 +3,16 @@ from selenium.webdriver.common.by import By
 import time
 import csv
 
-# Start browser
 driver = webdriver.Chrome()
 
-# Open website
 driver.get("https://realpython.github.io/fake-jobs/")
 
 time.sleep(3)
 
-# Find job cards
+# Scroll to load all jobs
+driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
+time.sleep(2)
+
 jobs = driver.find_elements(By.CLASS_NAME, "card-content")
 
 links = []
@@ -25,7 +26,7 @@ for job in jobs:
 
 driver.quit()
 
-# Save links to CSV
+# Save CSV
 with open("data/raw/job_links.csv", "w", newline="", encoding="utf-8") as f:
     writer = csv.writer(f)
     writer.writerow(["job_url"])
@@ -33,4 +34,4 @@ with open("data/raw/job_links.csv", "w", newline="", encoding="utf-8") as f:
     for link in links:
         writer.writerow([link])
 
-print("✅ Job links saved successfully!")
+print(f"✅ Total links saved: {len(links)}")

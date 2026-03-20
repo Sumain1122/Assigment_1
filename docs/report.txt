@@ -1,0 +1,33 @@
+Job Market Analysis Report
+
+Introduction:
+This project collects job listings from a public job website using Selenium and Scrapy. The goal is to analyze hiring trends and identify in-demand skills, locations, and companies.
+
+Data Collection:
+Selenium was used to automate browser interaction and collect job links. Scrapy was used to extract structured data from each job page including title, company, location, and description.
+
+Key Findings:
+
+1. Top Companies:
+   The dataset shows that certain companies are posting more jobs than others, indicating active hiring trends.
+
+2. Top Locations:
+   Most job opportunities are concentrated in specific cities or regions, suggesting higher demand in those areas.
+
+3. Top Skills:
+   Common skills identified from job descriptions include Python, SQL, and Java, which are highly demanded in technical roles.
+
+4. Entry-Level Opportunities:
+   Several internship and junior-level roles were found, indicating opportunities for fresh graduates.
+
+Conclusion:
+The job market analysis highlights the growing demand for technical skills and software-related roles. Companies are actively hiring across multiple locations, and entry-level opportunities are available for new professionals.
+
+Tools Used:
+
+- Selenium (for automation)
+- Scrapy (for data extraction)
+- Pandas (for analysis)
+
+Ethical Considerations:
+Only publicly available data was scraped. No login or restricted data was accessed
